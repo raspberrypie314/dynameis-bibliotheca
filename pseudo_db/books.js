@@ -101,7 +101,7 @@ const BOOKS = [
   },
   {
     id: 2010,
-    title: "Pengantar Metode Penelitian",
+    title: "Pengantar Metodologi",
     author: "Drs Rifai",
     genre: "Big Book",
     priceCategory: "A",
@@ -217,7 +217,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 145,
-    description: "Lorem",
+    description: "Hana Alisanwe merasa aneh dengan kejadian-kejadian yang terus menerus terjadi dalam kehidupannya. \n Penyebabnya adalah piano tanpa tuts not La yang merupakan hadiah ulang tahunnya. Piano itu membuat Hana tersiksa. Arwah-arwah misterius selalu menghantui dan berusaha mencelakakannya. Sampai suatu ketika, Hana ingin mengakhiri hidupnya. Dia sudah lelah dengan semua yang dialaminya. Tetapi, usahanya terhenti, karena tiba-tiba saja Elsi, teman sekelasnya, membawa Hana ke tahun 1989. Semua menjadi jelas. Tapi, tetap saja nyawa Hana terancam. Cuma satu sumber semua kengerian itu, piano tanpa tuts not La. Hana harus segera menghentikannya!",
     cover: "assets/fiksi/fiksi11.jpeg"
   },
   {
@@ -227,7 +227,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 162,
-    description: "Lorem",
+    description: "Steven mengajak teman-temannya membuka pintu yang selama ini tak pernah dibuka. Dia memberanikan diri mengungkap rahasia terpendam yang ada di sekolahnya. Selama ini, penghuni sekolah selalu diganggu. Selama ini pula, Steven mengumpulkan keberanian. \n Sayang..., ketika pintu telah dibuka, Steven dan teman-temannya tidak dapat berbuat apa-apa. Mereka tidak dapat bergerak sedikit pun. Hanya mampu berteriak ketika sebuah pisau mengancam keselamatan mereka. \n Beruntunglah seseorang datang menjadi pahlawan. Siapakah dia? \n Mampukah menyelamatkan Steven dan teman lainnya?",
     cover: "assets/fiksi/fiksi12.jpeg"
   },
   {
@@ -237,7 +237,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 148,
-    description: "Lorem",
+    description: "Yunda menemukan album tua ketika sedang membersihkan gudang. Dalam album tersebut, gadis tomboi ini menemukan foto ayah ketika menyusuri Taman Nasional Meru Betiri, di Jawa Timur. Rupanya kala itu ayah bertugas melacak keberadaan Manusia Siwil. Manusia kerdil yang hingga kini keberadaannya masih jadi misteri. \n Sejak itu Yunda mulai mencari tahu tentang Manusia Siwil. Dia menggali berbagai sumber, mulai dari internet, ensiklopedia, hingga artikel koran lama. Namun, pertanyaannya tidak kunjung terjawab. Melihat rasa ingin tahu Yunda yang besar, ayah mengajaknya mengunjungi Meru Betiri saat libur sekolah. Yunda sangat bersemangat. Dia bertekad mengungkap misteri yang belum pernah dipecahkan oleh ayahnya. \n Saat liburan tiba, ternyata ayah Yunda berhalangan berangkat. Yunda dan kawan-kawan nekat berangkat sendiri. Pengalaman apa yang mereka alami di hutan? Mengapa foto hasil jepretan mereka selalu menghilang? Akankah Yunda berkenalan dengan Manusia Siwil?",
     cover: "assets/fiksi/fiksi13.jpeg"
   },
   {
@@ -247,7 +247,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 166,
-    description: "Lorem",
+    description: "Aku menceritakan hal ini kepada teman-temanku, tapi mereka malah ketakutan. Kemudian, mereka mulai mengataiku sinting. Dan parahnya, kini aku sendirian. Teman-temanku yang manusia ternyata lebih mengerikan daripada makhluk halus yang kuhadapi. Masih lebih baik satpam tanpa kepala yang kutemui di koridor, atau guru IPA yang kepalanya meledak di laboratorium ... \n atau siswa yang lehernya tergantung di ruang musik. \n Satu-satunya manusia yang waras adalah Chris. Dia tercipta sama sepertiku. Bahkan, kemampuan supernaturalnya lebih keren daripada aku. Kami berdua sepakat untuk menguak rahasia kemampuan aneh kami. Namun ... semakin banyak kami mencari Informasi, semakin banyak makhluk halus gentayangan yang menyerang kami. Haruskah kami lanjutkan? Eh, tunggu... apa itu di belakangmu?",
     cover: "assets/fiksi/fiksi14.jpeg"
   },
   {
@@ -257,7 +257,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 153,
-    description: "Lorem",
+    description: "Bukan keinginanku untuk menghabiskan liburan musim panas di rumah Paman. Entahlah, terlalu banyak kenangan buruk di desa itu. Namun Ibu memintaku menemani Paman yang kesepian sejak ditinggal Bibi bertahun-tahun lalu. Jadi, aku mengajak Sakuya dan Yuu untuk liburan di sana. \n Kami menaiki Shinkansen dan dijemput mobil box pengantar sayuran. Rumah Paman besar sekali. Lebih besar dibandingkan yang terakhir kali kuingat. Pelayan berjejer dari pintu gerbang sampai pintu depan. Pintu-pintunya dilapisi kertas minyak berlukiskan pemandangan alam. Tampak sangat tradisional. Semua kukira akan menyenangkan.... \n Sampai akhirnya keanehan-keanehan itu terjadi. Mulai dari ketukan misterius di pintu gerbang, larangan memasuki kuil, festival lokal yang tidak boleh kami hadiri, dan puncaknya ... sesosok wanita berjari kurus, pucat, kebiruan, menyobek dinding kamarku dan melongok masuk. \n Dan wanita itu jelas bukan manusia.",
     cover: "assets/fiksi/fiksi15.jpeg"
   },
   {
@@ -267,7 +267,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 169,
-    description: "Lorem",
+    description: "Kamu tahu tidak, persimpangan bisa menyimpan banyak hal aneh? Mungkin persimpangan sekadar tempat di mana ruas jalan bertemu satu sama lain. Namun, bisa saja suatu cerita pernah hidup di sana. Kita tidak pernah tahu bukan, peristiwa apa yang pernah direkam dan dimiliki sebuah persimpangan? Meski begitu, persimpangan tetap merupakan tempat yang tepat supaya kamu bisa memilih. \n Beberapa kali Key dan Chris tersesat pada persimpangan jalan di tengah hutan ketika mencari kediaman majikan barunya, Tuan George. Tidak ada yang mau tinggal di hutan, kecuali keluarga George. Untuk mencapainya, mereka harus melewati hutan lebat penuh aura jahat. Rumor mengatakan, sesuatu bersemayam di sana, dan siap memangsa siapa saja. \n 'Dengar, Nak, ketika seseorang dilanda keputusasaan dan itu membuatnya menderita, dia pasti akan berdoa kepada Tuhan. Aku juga sering berdoa kepada Tuhan, walaupun aku bukanlah orang yang religius,' kata Si Pengemis kepada Key dan Chris. \n 'Namun, bukan hanya Tuhan yang mampu mendengar doamu. Ada sesuatu lain yang juga bisa mendengar permintaanmu. Berhati-hatilah! Dia adalah iblis...'",
     cover: "assets/fiksi/fiksi16.jpeg"
   },
   {
@@ -277,7 +277,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 155,
-    description: "Lorem",
+    description: "Andaikan aku tetap melanjutkannya, mungkin aku akan binasa ditelan waktu. Mati begitu saja. Tapi, setidaknya orang-orang pada masaku bisa bahagia menyaksikan pepohonan yang ada. Bukankah berbagi kesenangan adalah kesenangan tersendiri bagi yang memberikannya? \n Mungkin inilah hari terakhirku melihat dunia. Aku tetap pada pendirianku. Menyelamatkan bumi tercinta. Mungkin aku akan binasa setelah ini. Aku tak bisa hidup lebih lama dari ini. Aku tak pernah tahu apa yang akan terjadi setelah ini. Aku hanya bisa berharap anak cucuku mau menjaga bumi ini agar tetap terlihat indah. Agar generasi penerus bisa melihat apa yang kulihat saat ini .....",
     cover: "assets/fiksi/fiksi17.jpeg"
   },
   {
@@ -287,7 +287,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 183,
-    description: "Lorem",
+    description: "Autumn Fray mendapat kejutan pada ulang tahunnya yang ketujuh belas. Dia sudah paham, dia hanyalah anak yang diadopsi. Jadi ketika orangtua angkatnya mengirim Autumn ke asrama paling dingin di Alaska dia hanya bisa pasrah. Musim gugur tampak tak bekerja sama dengannya tahun ini. Tidak seindah namanya sendiri. \n Asrama itu berada di pinggir danau. Permukaan airnya dingin dan sangat gelap pada malam hari. Deretan pepohonan konifer berbaris rapi di seberangnya. Rumor bilang, ada kehidupan lain yang selalu terjadi lewat tengah malam. Misalnya kemunculan dua hantu bocah yang hobi menjebak manusia, perempuan bergaun putih yang berlayar di tengah danau, atau ilusi sekte misterius yang setiap malam mengadakan upacara. \n Awalnya Autumn anggap, itu hanya mitos, seperti misalnya dongeng-dongeng Cinderella atau Gadis Berkerudung Merah. Sampai akhirnya, Autumn mengalami itu semua pada hari pertama kedatangannya. Sekarang, apa yang Autumn lakukan?",
     cover: "assets/fiksi/fiksi18.jpeg"
   },
   {
@@ -297,7 +297,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "B",
     pages: 167,
-    description: "Lorem",
+    description: "Semua bermula dari tepi sungai itu. Ikan-ikan mungil memancingku turun, menggelitik gemasku untuk melompat dan menangkap mereka satu per satu. Dan aku terpancing. Aku masuk ke tepian sungai untuk bermain-main. Hanya  ... aku tidak tahu ... kalau aku akhirnya akan tenggelam. Jauh ... jauh ... ke dalam. Membiarkan air sungai menyesaki paru-paruku. Ketika aku bangun, langit masih biru, dedaunan masih hijau. Namun, ada satu yang berbeda. Aku bukanlah aku yang dulu. Aku tumbuh lima tahun lebih tua, tetapi aku berada 180 tahun lebih awal dibandingkan dengan  yang kukira. Namaku Sekar, kini. Terdampar di masa penjajahan Belanda. Berjuang melawan Darren van de Houston, bersama Ratih dan seorang gadis Belanda, Janet van Coullen. Namun, nasib sialku tak berhenti di sini saja. Aku juga mengemban misi rahasia. Pertanyaannya, sanggupkah aku menyelesaikan misi ini? Padahal aku terpaut ratusan tahun dari rumahku yang sebenarnya?",
     cover: "assets/fiksi/fiksi19.jpeg"
   },
 ];

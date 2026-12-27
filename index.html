@@ -30,6 +30,13 @@
     <section class="books-section">
       <img src="image2.png" alt="Banner" class="banner-image" />
       <h2>Daftar Buku</h2>
+      <div class="filter-row">
+        <select id="genre-filter">
+          <option value="all">Semua</option>
+          <option value="Fiksi">Fiksi</option>
+          <option value="Big Book">Big Book</option>
+        </select>
+      </div>
       <div id="books-grid" class="books-grid"></div>
     </section>
   </main>
@@ -63,13 +70,18 @@
       const grid = document.getElementById("books-grid");
       grid.innerHTML = "";
       const keyword = filter.trim().toLowerCase();
+      const genreFilter = document.getElementById("genre-filter").value;
 
       getSortedBooks().filter(book => {
-        if (!keyword) return true;
-        return (
+        const matchKeyword = !keyword ||
           book.title.toLowerCase().includes(keyword) ||
-          book.author.toLowerCase().includes(keyword)
-        );
+          book.author.toLowerCase().includes(keyword);
+
+        const matchGenre = genreFilter === "all" ||
+          book.genre === genreFilter ||
+          book.genre === "Bundel";
+
+        return matchKeyword && matchGenre;
       }).forEach(book => {
         const card = document.createElement("div");
         card.className = "book-card";
@@ -94,7 +106,7 @@
         });
         grid.appendChild(card);
       });
-      document.querySelectorAll(".add-btn").forEach(btn => {
+      document.querySelectorAll(".add-btn[data-id]").forEach(btn => {
         btn.addEventListener("click", (e) => {
           e.stopPropagation();
           addToCart(Number(btn.dataset.id));
@@ -128,6 +140,7 @@
     document.getElementById("book-modal").addEventListener("click", (e) => {
       if (e.target.id === "book-modal") closeModal();
     });
+
     document.getElementById("modal-add-btn").addEventListener("click", () => {
       if (currentBookId) addToCart(currentBookId);
       closeModal();
@@ -152,12 +165,15 @@
 
     function updateCartCount() {
       const cart = getCart();
-      document.getElementById("cart-count").textContent =
-        cart.reduce((sum, item) => sum + item.qty, 0);
+      document.getElementById("cart-count").textContent = cart.length;
     }
 
     document.getElementById("search-input").addEventListener("input", (e) => {
       renderBooks(e.target.value);
+    });
+
+    document.getElementById("genre-filter").addEventListener("change", () => {
+      renderBooks(document.getElementById("search-input").value);
     });
 
     document.getElementById("reset-btn").addEventListener("click", () => {
