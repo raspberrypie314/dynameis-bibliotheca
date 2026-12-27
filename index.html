@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynameis Bibliotheca</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <span class="brand-icon"><i class="fa-solid fa-pen-nib"></i></span>
+      <span>Dynameis Bibliotheca</span>
+    </div>
+    <div class="navbar-right">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="search-input" placeholder="Cari judul atau author..." />
+      </div>
+      <a href="cart.html" class="cart-btn" title="Keranjang">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-count-badge" id="cart-count">0</span>
+      </a>
+      <button class="reset-btn" id="reset-btn" title="Reset keranjang"><i class="fa-solid fa-rotate-left"></i></button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="books-section">
+      <img src="image2.png" alt="Banner" class="banner-image" />
+      <h2>Daftar Buku</h2>
+      <div id="books-grid" class="books-grid"></div>
+    </section>
+  </main>
+
+  <!-- Modal detail buku -->
+  <div id="book-modal" class="modal">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <div class="modal-body">
+        <img id="modal-cover" class="modal-cover" src="" alt="" />
+        <div class="modal-info">
+          <h3 id="modal-title"></h3>
+          <p id="modal-author" class="modal-author"></p>
+          <p id="modal-pages" class="modal-pages"></p>
+          <p id="modal-genre" class="modal-genre"></p>
+          <p id="modal-desc" class="modal-desc"></p>
+          <p id="modal-price" class="modal-price"></p>
+          <button id="modal-add-btn" class="add-btn cart-icon-btn" title="Tambah ke keranjang"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="pseudo_db/price.js"></script>
+  <script src="pseudo_db/referral.js"></script>
+  <script src="pseudo_db/books.js"></script>
+  <script>
+    let currentBookId = null;
+
+    function renderBooks(filter = "") {
+      const grid = document.getElementById("books-grid");
+      grid.innerHTML = "";
+      const keyword = filter.trim().toLowerCase();
+
+      getSortedBooks().filter(book => {
+        if (!keyword) return true;
+        return (
+          book.title.toLowerCase().includes(keyword) ||
+          book.author.toLowerCase().includes(keyword)
+        );
+      }).forEach(book => {
+        const card = document.createElement("div");
+        card.className = "book-card";
+        const price = getItemPrice(book, false);
+        const isBundle = book.priceCategory === null;
+        card.innerHTML = `
+          <img src="${book.cover}" alt="${book.title}" class="book-cover" />
+          <div class="book-info">
+            <div class="book-tags">
+              <span class="genre-tag">${book.genre}</span>
+              <span class="pages-tag">${book.pages} hal</span>
+            </div>
+            <h3>${book.title}</h3>
+            <p class="author">${book.author}</p>
+            <p class="price">Rp${price.toLocaleString("id-ID")}${isBundle ? " (Bundel)" : ""}</p>
+            <button class="add-btn cart-icon-btn" data-id="${book.id}" title="Tambah ke keranjang"><i class="fa-solid fa-cart-plus"></i></button>
+          </div>
+        `;
+        card.addEventListener("click", (e) => {
+          if (e.target.closest(".add-btn")) return;
+          openModal(book.id);
+        });
+        grid.appendChild(card);
+      });
+      document.querySelectorAll(".add-btn").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          addToCart(Number(btn.dataset.id));
+        });
+      });
+    }
+
+    function openModal(bookId) {
+      const book = getBookById(bookId);
+      if (!book) return;
+      currentBookId = bookId;
+      document.getElementById("modal-cover").src = book.cover;
+      document.getElementById("modal-cover").alt = book.title;
+      document.getElementById("modal-title").textContent = book.title;
+      document.getElementById("modal-author").textContent = book.author;
+      document.getElementById("modal-pages").textContent = `${book.pages} hal`;
+      document.getElementById("modal-genre").textContent = book.genre;
+      document.getElementById("modal-desc").textContent = book.description.replace(/\n/g, "\n\n");
+      const price = getItemPrice(book, false);
+      const isBundle = book.priceCategory === null;
+      document.getElementById("modal-price").textContent =
+        `Rp${price.toLocaleString("id-ID")}${isBundle ? " (Bundel)" : ""}`;
+      document.getElementById("book-modal").style.display = "flex";
+    }
+
+    function closeModal() {
+      document.getElementById("book-modal").style.display = "none";
+    }
+
+    document.querySelector(".modal-close").addEventListener("click", closeModal);
+    document.getElementById("book-modal").addEventListener("click", (e) => {
+      if (e.target.id === "book-modal") closeModal();
+    });
+    document.getElementById("modal-add-btn").addEventListener("click", () => {
+      if (currentBookId) addToCart(currentBookId);
+      closeModal();
+    });
+
+    function getCart() {
+      return JSON.parse(sessionStorage.getItem("dynameis_cart") || "[]");
+    }
+
+    function saveCart(cart) {
+      sessionStorage.setItem("dynameis_cart", JSON.stringify(cart));
+      updateCartCount();
+    }
+
+    function addToCart(bookId) {
+      const cart = getCart();
+      const existing = cart.find(item => item.id === Number(bookId));
+      if (existing) return;
+      cart.push({ id: Number(bookId), qty: 1 });
+      saveCart(cart);
+    }
+
+    function updateCartCount() {
+      const cart = getCart();
+      document.getElementById("cart-count").textContent =
+        cart.reduce((sum, item) => sum + item.qty, 0);
+    }
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      renderBooks(e.target.value);
+    });
+
+    document.getElementById("reset-btn").addEventListener("click", () => {
+      sessionStorage.removeItem("dynameis_cart");
+      updateCartCount();
+    });
+
+    renderBooks();
+    updateCartCount();
+  </script>
+</body>
+</html>

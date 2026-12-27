@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keranjang — Dynameis Bibliotheca</title>
+  <link rel="stylesheet" href="stylecart.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-brand">
+      <span class="brand-icon"><i class="fa-solid fa-pen-nib"></i></span>
+      <span>Dynameis Bibliotheca</span>
+    </div>
+    <div class="navbar-right">
+      <button class="reset-btn" id="reset-btn" title="Reset keranjang"><i class="fa-solid fa-rotate-left"></i></button>
+      <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Kembali</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h2>Keranjang Belanja</h2>
+
+    <div class="referral-box">
+      <input type="text" id="referral-input" placeholder="Masukkan kode referral untuk mendapat bonus buku atau diskon" />
+      <button id="apply-referral-btn">Terapkan</button>
+      <small id="referral-status" class="referral-status"></small>
+    </div>
+
+    <div id="cart-items"></div>
+    <div id="cart-summary" class="cart-summary"></div>
+    <div class="checkout-section">
+      <button id="checkout-btn" class="checkout-btn"><i class="fa-brands fa-whatsapp"></i> Checkout via WhatsApp</button>
+    </div>
+  </main>
+
+  <script src="pseudo_db/price.js"></script>
+  <script src="pseudo_db/referral.js"></script>
+  <script src="pseudo_db/books.js"></script>
+  <script>
+    const WA_NUMBER = "6281313295894";
+
+    let referralCode = normalizeReferral(sessionStorage.getItem("dynameis_referral") || "");
+    let useReferral = isValidReferral(referralCode);
+
+    function getCart() {
+      return JSON.parse(sessionStorage.getItem("dynameis_cart") || "[]");
+    }
+
+    function saveCart(cart) {
+      sessionStorage.setItem("dynameis_cart", JSON.stringify(cart));
+    }
+
+    function renderCart() {
+      const cart = getCart();
+      const container = document.getElementById("cart-items");
+      const summaryEl = document.getElementById("cart-summary");
+      const checkoutBtn = document.getElementById("checkout-btn");
+
+      if (cart.length === 0) {
+        container.innerHTML = `<p class="empty-cart">Keranjang kosong. <a href="index.html">Pilih buku</a></p>`;
+        summaryEl.innerHTML = "";
+        checkoutBtn.disabled = true;
+        return;
+      }
+
+      let total = 0;
+      let html = "";
+
+      const hasBook = cart.some(item => {
+        const b = getBookById(item.id);
+        return b && b.priceCategory !== null;
+      });
+      const hasBundle = cart.some(item => {
+        const b = getBookById(item.id);
+        return b && b.priceCategory === null;
+      });
+
+      cart.forEach(item => {
+        const book = getBookById(item.id);
+        if (!book) return;
+        const unitPrice = getItemPrice(book, useReferral);
+        const subtotal = unitPrice * item.qty;
+        total += subtotal;
+        const isBundle = book.priceCategory === null;
+        html += `
+          <div class="cart-item">
+            <img src="${book.cover}" alt="${book.title}" class="cart-cover" />
+            <div class="cart-info">
+              <h3>${book.title}</h3>
+              <p class="genre">${book.genre}${isBundle ? " • Bundel" : ""}</p>
+              <p class="unit-price">Rp${unitPrice.toLocaleString("id-ID")}</p>
+              <p class="subtotal">Subtotal: Rp${subtotal.toLocaleString("id-ID")}</p>
+            </div>
+            <div class="cart-actions">
+              <button class="delete-btn" data-id="${book.id}"><i class="fa-solid fa-trash"></i></button>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+
+      summaryEl.innerHTML = `
+        <h3>Total: Rp${total.toLocaleString("id-ID")}</h3>
+        ${useReferral ? `<p class="referral-note">Referral aktif: <strong>${referralCode}</strong></p>` : ""}
+        ${useReferral && hasBook ? `<p class="referral-note">+ 3 buku bonus.</p>` : ""}
+        ${useReferral && hasBundle ? `<p class="referral-note">Harga bundel turun jadi Rp56.000.</p>` : ""}
+      `;
+
+      document.querySelectorAll(".delete-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = Number(btn.dataset.id);
+          const cart = getCart().filter(i => i.id !== id);
+          saveCart(cart);
+          renderCart();
+        });
+      });
+
+      checkoutBtn.disabled = false;
+    }
+
+    function checkout() {
+      const cart = getCart();
+      if (cart.length === 0) return;
+
+      const hasBook = cart.some(item => {
+        const b = getBookById(item.id);
+        return b && b.priceCategory !== null;
+      });
+
+      let total = 0;
+      let lines = [];
+      let no = 1;
+
+      cart.forEach(item => {
+        const book = getBookById(item.id);
+        if (!book) return;
+        const unitPrice = getItemPrice(book, useReferral);
+        const subtotal = unitPrice * item.qty;
+        total += subtotal;
+        lines.push(`${no}. ${book.title} = Rp${subtotal.toLocaleString("id-ID")}`);
+        no++;
+      });
+
+      if (useReferral && hasBook) {
+        lines.push(`- [BONUS] 3 buku bonus (gratis)`);
+      }
+
+      let message = `Halo Admin Dynameis Bibliotheca, saya ingin membeli:\n`;
+      message += lines.join("\n");
+      message += `\nTotal: Rp${total.toLocaleString("id-ID")}`;
+      if (useReferral) message += ` dengan kode referral ${referralCode}`;
+      message += `\nMohon info pembayarannya.`;
+
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(message)}`, "_blank");
+    }
+
+    document.getElementById("referral-input").value = referralCode;
+
+    document.getElementById("apply-referral-btn").addEventListener("click", () => {
+      const input = document.getElementById("referral-input").value;
+      const status = document.getElementById("referral-status");
+      const code = normalizeReferral(input);
+
+      if (!code) {
+        referralCode = "";
+        useReferral = false;
+        sessionStorage.removeItem("dynameis_referral");
+        status.textContent = "";
+        renderCart();
+        return;
+      }
+
+      if (isValidReferral(code)) {
+        referralCode = code;
+        useReferral = true;
+        sessionStorage.setItem("dynameis_referral", code);
+        status.textContent = `Kode referral "${code}" valid.`;
+        status.style.color = "#2e8b57";
+      } else {
+        referralCode = "";
+        useReferral = false;
+        sessionStorage.removeItem("dynameis_referral");
+        status.textContent = `Kode referral "${code}" tidak valid.`;
+        status.style.color = "#b22222";
+      }
+      renderCart();
+    });
+
+    document.getElementById("reset-btn").addEventListener("click", () => {
+      sessionStorage.removeItem("dynameis_cart");
+      renderCart();
+    });
+
+    document.getElementById("checkout-btn").addEventListener("click", checkout);
+    renderCart();
+  </script>
+</body>
+</html>
