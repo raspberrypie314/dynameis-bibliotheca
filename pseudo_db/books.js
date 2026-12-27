@@ -58,7 +58,7 @@ const BOOKS = [
     genre: "Big Book",
     priceCategory: "B",
     pages: 186,
-    description: "Lorem ipsum",
+    description: "Berstatus sebagai karyawan BUMN menjadi mimpi banyak orang. Jumlahnya tak kalah banyak dengan banyaknya calon pegawai negeri sipil (CPNS). Gaji relatif besar dan fasilitas yang didapat merupakan salah satu faktor ramainya penerimaan karyawan BUMN. Dahulu, proses seleksi seringkali hanya berdasarkan pada surat lamaran, nilai akademis, dan gelar. Namun, kini calon karyawan BUMN dituntut untuk semakin cerdas secara akademis, emosional, dan memiliki kematangan sosial yang tinggi. \n Mempersiapkan diri menjelang tes tidak saja hanya dengan kerja keras, tetapi dengan kerja cerdas. Mempelajari semua kisi-kisi soal seleksi karyawan sangat dianjurkan, tetapi harus disesuaikan juga dengan masing-masing porsi soal yang biasa muncul. Dalam buku ini antarjenis soal disajikan dalam jumlah yang bervariasi mengikuti kebiasaan yang umum terjadi dalam tes-tes BUMN. Mau jadi karyawan BUMN? Baca buku ini!",
     cover: "assets/bigbook/bigbook5.jpeg"
   },
   {
@@ -86,7 +86,7 @@ const BOOKS = [
     genre: "Big Book",
     priceCategory: "B",
     pages: 478,
-    description: "Lorem ipsum",
+    description: "Psikotes merupakan alat atau sarana yang digunakan bagi Psikolog untuk memahami secara utuh aspek-aspek psikologis setiap individu yang mengikuti tes tersebut. Tes ini biasa digunakan perusahaan dalam merekrut karyawannya, seleksi masuk PTN, dan lain-lain. Ada banyak jenis tes dalam rangkaian psikotes, yang sering digunakan adalah tes kemampuan Verbal, Numerik, Penalaran, Spasial, Tes Kemampuan Umum (TKU), maupun tes Kepribadian. \n Sampai saat ini banyak orang beranggapan bahwa psikotes adalah tes keberuntungan. Faktanya, tidak jarang orang pandai yang tidak lolos psikotes. Lalu, apa faktor lolos psikotes? Ternyata, orang yang lolos psikotes adalah mereka yang melakukan persiapan yang matang. Dalam buku ini dibahas semua jenis rangkaian psikotes Plus Tips & Trik melaluinya dan dibahas langsung oleh Pakarnya. \n 'Sukses bukan sebuah kebetulan. la adalah hasil kerja keras. Pemenang bukan mereka yang tak pernah gagal, tapi mereka yang tak pernah menyerah.'",
     cover: "assets/bigbook/bigbook8.jpeg"
   },
   {
@@ -96,7 +96,7 @@ const BOOKS = [
     genre: "Big Book",
     priceCategory: "B",
     pages: 375,
-    description: "Lorem ipsum",
+    description: "Kumpulan 1001 Soal + Bahas Psikotes Terlengkap. Untuk Keperluan Tes: Tes CPNS, Tes BUMN, Tes masuk TNI/POLRI, Tes Masuk Bank, Tes Masuk Perusahaan Swasta, Tes Promosi Jabatan, Tes Masuk PTN, Tes Masuk, Pascasarjana (S2/S3)",
     cover: "assets/bigbook/bigbook9.jpeg"
   },
   {
@@ -106,7 +106,7 @@ const BOOKS = [
     genre: "Big Book",
     priceCategory: "A",
     pages: 161,
-    description: "Lorem ipsum",
+    description: "Perkembangan ilmu pengetahuan dan teknologi tidak dapat dilepaskan dari kontribusi penelitian. Oleh karena itu, kualitas seorang peneliti manjadi faktor yang sangat penting dalam perkembangan ilmu pengetahuan dan teknologi tersebut. Satu diantara upaya meningkatkan kualitas peneliti itu adalah dengan menyediakan sebanyak-banyaknya bahan bacaan terkait dengan metodologi penelitian. Penulisan Buku Pengantar Metodologi Penelitian ini adalah untuk ikut serta menyediakan bahan bacaan terkait metode penelitian dimaksud. Buku ini dapat dibaca oleh setiap orang yang mempunyai minat dalam metode penelitian, utamanya bagi mahasiswa, karena mau tidak mau harus mempelajari metode penelitian untuk menyelesaikan tugas akhir studinya. Mudah-mudahan usaha permulaan ini mendapat dukungan dan bermanfaat bagi khasanah kepustakaan dan pengembangan ilmu pengetahuan.",
     cover: "assets/bigbook/bigbook10.jpeg"
   },
 /*====================Fiksi====================*/
@@ -299,6 +299,277 @@ const BOOKS = [
     pages: 167,
     description: "Semua bermula dari tepi sungai itu. Ikan-ikan mungil memancingku turun, menggelitik gemasku untuk melompat dan menangkap mereka satu per satu. Dan aku terpancing. Aku masuk ke tepian sungai untuk bermain-main. Hanya  ... aku tidak tahu ... kalau aku akhirnya akan tenggelam. Jauh ... jauh ... ke dalam. Membiarkan air sungai menyesaki paru-paruku. Ketika aku bangun, langit masih biru, dedaunan masih hijau. Namun, ada satu yang berbeda. Aku bukanlah aku yang dulu. Aku tumbuh lima tahun lebih tua, tetapi aku berada 180 tahun lebih awal dibandingkan dengan  yang kukira. Namaku Sekar, kini. Terdampar di masa penjajahan Belanda. Berjuang melawan Darren van de Houston, bersama Ratih dan seorang gadis Belanda, Janet van Coullen. Namun, nasib sialku tak berhenti di sini saja. Aku juga mengemban misi rahasia. Pertanyaannya, sanggupkah aku menyelesaikan misi ini? Padahal aku terpaut ratusan tahun dari rumahku yang sebenarnya?",
     cover: "assets/fiksi/fiksi19.jpeg"
+  },
+    {
+    id: 3019,
+    title: "Reinkarnasi",
+    author: "Ditta Hakha",
+    genre: "Fiksi",
+    priceCategory: "B",
+    pages: 167,
+    description: "Semua bermula dari tepi sungai itu. Ikan-ikan mungil memancingku turun, menggelitik gemasku untuk melompat dan menangkap mereka satu per satu. Dan aku terpancing. Aku masuk ke tepian sungai untuk bermain-main. Hanya  ... aku tidak tahu ... kalau aku akhirnya akan tenggelam. Jauh ... jauh ... ke dalam. Membiarkan air sungai menyesaki paru-paruku. Ketika aku bangun, langit masih biru, dedaunan masih hijau. Namun, ada satu yang berbeda. Aku bukanlah aku yang dulu. Aku tumbuh lima tahun lebih tua, tetapi aku berada 180 tahun lebih awal dibandingkan dengan  yang kukira. Namaku Sekar, kini. Terdampar di masa penjajahan Belanda. Berjuang melawan Darren van de Houston, bersama Ratih dan seorang gadis Belanda, Janet van Coullen. Namun, nasib sialku tak berhenti di sini saja. Aku juga mengemban misi rahasia. Pertanyaannya, sanggupkah aku menyelesaikan misi ini? Padahal aku terpaut ratusan tahun dari rumahku yang sebenarnya?",
+    cover: "assets/fiksi/fiksi19.jpeg"
+  },
+  /*====================Fiksi====================*/
+  {
+    id: 3020,
+    title: "Bergaya Sebelum Mati",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 113,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/3/38/Say_Cheese_and_Die%21_%28Cover%29.jpg/revision/latest?cb=20170205154147"
+  },
+  {
+    id: 3021,
+    title: "Boneka Hidup Beraksi",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 144,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/b/b0/Night_of_the_Living_Dummy_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20190210180258"
+  },
+  {
+    id: 3022,
+    title: "Darah Monster",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 115,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/f/fa/Monster_Blood_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20221103192239"
+  },
+  {
+    id: 3023,
+    title: "Darah Monster 2",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 132,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/8e/Monster_Blood_II_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20201218203509"
+  },
+  {
+    id: 3024,
+    title: "Gadis Pecinta Monster",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 147,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/a/a0/The_Girl_Who_Cried_Monster_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170418022523"
+  },
+  {
+    id: 3025,
+    title: "Gara-gara Cermin Ajaib",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 160,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/9/91/Let%27s_Get_Invisible%21_%28Cover%29.jpg/revision/latest?cb=20161223003928"
+  },
+  {
+    id: 3026,
+    title: "Hantu Auditorium",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 136,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/0/05/Phantom_of_the_Auditorium_%28Cover%29.jpg/revision/latest?cb=20160812045157"
+  },
+  {
+    id: 3027,
+    title: "Hantu Penunggu Sekolah",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 130,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/5/5b/The_Haunted_School_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170418032432"
+  },
+  {
+    id: 3028,
+    title: "Jangan Sembarang Mengucapkan Keinginan",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 126,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/80/Be_Careful_What_You_Wish_For..._%28Cover%29.jpg/revision/latest?cb=20160701230244"
+  },
+  {
+    id: 3029,
+    title: "Jauhi Ruang Bawah Tanah",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 107,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/0/0c/Stay_Out_of_the_Basement_%28Cover%29.jpg/revision/latest?cb=20160705013444"
+  },
+  {
+    id: 3030,
+    title: "Kembalinya Sang Mumi",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 142,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/f/ff/Return_of_the_Mummy_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20221104124710"
+  },
+  {
+    id: 3031,
+    title: "Komplotan Mahkluk Kadal",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 123,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/2/23/Calling_All_Creeps%21_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170607002727"
+  },
+  {
+    id: 3032,
+    title: "Kutukan Makam Mumi",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 122,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/4f/The_Curse_of_the_Mummy%27s_Tomb_%28Cover%29.jpg/revision/latest?cb=20161024015635"
+  },
+  {
+    id: 3033,
+    title: "Manusia Serigala Rawa Demam",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 124,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/4b/The_Werewolf_of_Fever_Swamp_%28Cover%29.jpg/revision/latest?cb=20160628144040"
+  },
+  {
+    id: 3034,
+    title: "Mesin Tik Hantu",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 117,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/49/The_Blob_That_Ate_Everyone_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170621002332"
+  },
+  {
+    id: 3035,
+    title: "Pantai Hantu",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 129,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/f/f6/Ghost_Beach_%28Cover%29.jpg/revision/latest?cb=20161103023556"
+  },
+  {
+    id: 3036,
+    title: "Pembalasan di Malam Halloween",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 122,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/0/01/Attack_of_the_Jack-O%27-Lanterns_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170502132309"
+  },
+  {
+    id: 3037,
+    title: "Percuma Menakut-nakutiku!",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 125,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/d/dd/You_Can%27t_Scare_Me%21_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20221103172849"
+  },
+  {
+    id: 3038,
+    title: "Piano Hantu",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 126,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/9/96/Piano_Lessons_Can_Be_Murder_%28Cover%29.jpg/revision/latest?cb=20160604235553"
+  },
+  {
+    id: 3039,
+    title: "Selamat Datang di Camp Nightmare",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 149,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/6/65/Welcome_to_Camp_Nightmare_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170511014832"
+  },
+  {
+    id: 3040,
+    title: "Selamat Datang di Rumah Mati",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 112,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/88/Welcome_to_Dead_House_%28Cover%29.jpg/revision/latest?cb=20221105210714"
+  },
+  {
+    id: 3041,
+    title: "Si Raja Cacing",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 123,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/9/94/Go_Eat_Worms%21_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20160604225237"
+  },
+  {
+    id: 3042,
+    title: "Suatu Hari di Horrorland",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 131,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/85/One_Day_at_HorrorLand_%28Cover%29.jpg/revision/latest?cb=20161230231358"
+  },
+  {
+    id: 3043,
+    title: "Teror Orang-orangan Sawah",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 121,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/2/2a/The_Scarecrow_Walks_at_Midnight_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20161223185118"
+  },
+  {
+    id: 3044,
+    title: "Tetangga Hantu",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 137,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/1/19/The_Ghost_Next_Door_%28Cover%29.jpg/revision/latest?cb=20170207050205"
+  },
+  {
+    id: 3045,
+    title: "Topeng Hantu",
+    author: "Goosebumps",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 119,
+    description: "Lorem",
+    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/40/The_Haunted_Mask_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170415152351"
   },
 ];
 
