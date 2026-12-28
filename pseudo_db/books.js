@@ -300,17 +300,6 @@ const BOOKS = [
     description: "Semua bermula dari tepi sungai itu. Ikan-ikan mungil memancingku turun, menggelitik gemasku untuk melompat dan menangkap mereka satu per satu. Dan aku terpancing. Aku masuk ke tepian sungai untuk bermain-main. Hanya  ... aku tidak tahu ... kalau aku akhirnya akan tenggelam. Jauh ... jauh ... ke dalam. Membiarkan air sungai menyesaki paru-paruku. Ketika aku bangun, langit masih biru, dedaunan masih hijau. Namun, ada satu yang berbeda. Aku bukanlah aku yang dulu. Aku tumbuh lima tahun lebih tua, tetapi aku berada 180 tahun lebih awal dibandingkan dengan  yang kukira. Namaku Sekar, kini. Terdampar di masa penjajahan Belanda. Berjuang melawan Darren van de Houston, bersama Ratih dan seorang gadis Belanda, Janet van Coullen. Namun, nasib sialku tak berhenti di sini saja. Aku juga mengemban misi rahasia. Pertanyaannya, sanggupkah aku menyelesaikan misi ini? Padahal aku terpaut ratusan tahun dari rumahku yang sebenarnya?",
     cover: "assets/fiksi/fiksi19.jpeg"
   },
-    {
-    id: 3019,
-    title: "Reinkarnasi",
-    author: "Ditta Hakha",
-    genre: "Fiksi",
-    priceCategory: "B",
-    pages: 167,
-    description: "Semua bermula dari tepi sungai itu. Ikan-ikan mungil memancingku turun, menggelitik gemasku untuk melompat dan menangkap mereka satu per satu. Dan aku terpancing. Aku masuk ke tepian sungai untuk bermain-main. Hanya  ... aku tidak tahu ... kalau aku akhirnya akan tenggelam. Jauh ... jauh ... ke dalam. Membiarkan air sungai menyesaki paru-paruku. Ketika aku bangun, langit masih biru, dedaunan masih hijau. Namun, ada satu yang berbeda. Aku bukanlah aku yang dulu. Aku tumbuh lima tahun lebih tua, tetapi aku berada 180 tahun lebih awal dibandingkan dengan  yang kukira. Namaku Sekar, kini. Terdampar di masa penjajahan Belanda. Berjuang melawan Darren van de Houston, bersama Ratih dan seorang gadis Belanda, Janet van Coullen. Namun, nasib sialku tak berhenti di sini saja. Aku juga mengemban misi rahasia. Pertanyaannya, sanggupkah aku menyelesaikan misi ini? Padahal aku terpaut ratusan tahun dari rumahku yang sebenarnya?",
-    cover: "assets/fiksi/fiksi19.jpeg"
-  },
-  /*====================Fiksi====================*/
   {
     id: 3020,
     title: "Bergaya Sebelum Mati",
@@ -319,7 +308,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 113,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/3/38/Say_Cheese_and_Die%21_%28Cover%29.jpg/revision/latest?cb=20170205154147"
+    cover: "assets/fiksi/fiksi20.webp"
   },
   {
     id: 3021,
@@ -329,7 +318,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 144,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/b/b0/Night_of_the_Living_Dummy_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20190210180258"
+    cover: "assets/fiksi/fiksi21.webp"
   },
   {
     id: 3022,
@@ -339,7 +328,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 115,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/f/fa/Monster_Blood_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20221103192239"
+    cover: "assets/fiksi/fiksi22.webp"
   },
   {
     id: 3023,
@@ -349,7 +338,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 132,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/8e/Monster_Blood_II_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20201218203509"
+    cover: "assets/fiksi/fiksi23.webp"
   },
   {
     id: 3024,
@@ -359,7 +348,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 147,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/a/a0/The_Girl_Who_Cried_Monster_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170418022523"
+    cover: "assets/fiksi/fiksi24.webp"
   },
   {
     id: 3025,
@@ -369,7 +358,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 160,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/9/91/Let%27s_Get_Invisible%21_%28Cover%29.jpg/revision/latest?cb=20161223003928"
+    cover: "assets/fiksi/fiksi25.webp"
   },
   {
     id: 3026,
@@ -379,7 +368,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 136,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/0/05/Phantom_of_the_Auditorium_%28Cover%29.jpg/revision/latest?cb=20160812045157"
+    cover: "assets/fiksi/fiksi26.webp"
   },
   {
     id: 3027,
@@ -389,7 +378,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 130,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/5/5b/The_Haunted_School_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170418032432"
+    cover: "assets/fiksi/fiksi27.webp"
   },
   {
     id: 3028,
@@ -399,7 +388,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 126,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/80/Be_Careful_What_You_Wish_For..._%28Cover%29.jpg/revision/latest?cb=20160701230244"
+    cover: "assets/fiksi/fiksi28.webp"
   },
   {
     id: 3029,
@@ -409,7 +398,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 107,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/0/0c/Stay_Out_of_the_Basement_%28Cover%29.jpg/revision/latest?cb=20160705013444"
+    cover: "assets/fiksi/fiksi29.webp"
   },
   {
     id: 3030,
@@ -419,7 +408,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 142,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/f/ff/Return_of_the_Mummy_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20221104124710"
+    cover: "assets/fiksi/fiksi30.webp"
   },
   {
     id: 3031,
@@ -429,7 +418,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 123,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/2/23/Calling_All_Creeps%21_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170607002727"
+    cover: "assets/fiksi/fiksi31.webp"
   },
   {
     id: 3032,
@@ -439,7 +428,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 122,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/4f/The_Curse_of_the_Mummy%27s_Tomb_%28Cover%29.jpg/revision/latest?cb=20161024015635"
+    cover: "assets/fiksi/fiksi32.webp"
   },
   {
     id: 3033,
@@ -449,7 +438,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 124,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/4b/The_Werewolf_of_Fever_Swamp_%28Cover%29.jpg/revision/latest?cb=20160628144040"
+    cover: "assets/fiksi/fiksi33.webp"
   },
   {
     id: 3034,
@@ -459,7 +448,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 117,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/49/The_Blob_That_Ate_Everyone_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170621002332"
+    cover: "assets/fiksi/fiksi34.webp"
   },
   {
     id: 3035,
@@ -469,7 +458,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 129,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/f/f6/Ghost_Beach_%28Cover%29.jpg/revision/latest?cb=20161103023556"
+    cover: "assets/fiksi/fiksi35.webp"
   },
   {
     id: 3036,
@@ -479,7 +468,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 122,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/0/01/Attack_of_the_Jack-O%27-Lanterns_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170502132309"
+    cover: "assets/fiksi/fiksi36.webp"
   },
   {
     id: 3037,
@@ -489,7 +478,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 125,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/d/dd/You_Can%27t_Scare_Me%21_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20221103172849"
+    cover: "assets/fiksi/fiksi37.webp"
   },
   {
     id: 3038,
@@ -499,7 +488,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 126,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/9/96/Piano_Lessons_Can_Be_Murder_%28Cover%29.jpg/revision/latest?cb=20160604235553"
+    cover: "assets/fiksi/fiksi38.webp"
   },
   {
     id: 3039,
@@ -509,7 +498,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 149,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/6/65/Welcome_to_Camp_Nightmare_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170511014832"
+    cover: "assets/fiksi/fiksi39.webp"
   },
   {
     id: 3040,
@@ -519,7 +508,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 112,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/88/Welcome_to_Dead_House_%28Cover%29.jpg/revision/latest?cb=20221105210714"
+    cover: "assets/fiksi/fiksi40.webp"
   },
   {
     id: 3041,
@@ -529,7 +518,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 123,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/9/94/Go_Eat_Worms%21_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20160604225237"
+    cover: "assets/fiksi/fiksi41.webp"
   },
   {
     id: 3042,
@@ -539,7 +528,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 131,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/8/85/One_Day_at_HorrorLand_%28Cover%29.jpg/revision/latest?cb=20161230231358"
+    cover: "assets/fiksi/fiksi42.webp"
   },
   {
     id: 3043,
@@ -549,7 +538,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 121,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/2/2a/The_Scarecrow_Walks_at_Midnight_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20161223185118"
+    cover: "assets/fiksi/fiksi43.webp"
   },
   {
     id: 3044,
@@ -559,7 +548,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 137,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/1/19/The_Ghost_Next_Door_%28Cover%29.jpg/revision/latest?cb=20170207050205"
+    cover: "assets/fiksi/fiksi44.webp"
   },
   {
     id: 3045,
@@ -569,7 +558,7 @@ const BOOKS = [
     priceCategory: "A",
     pages: 119,
     description: "Lorem",
-    cover: "https://static.wikia.nocookie.net/goosebumps/images/4/40/The_Haunted_Mask_%28Cover%29.jpg/revision/latest/scale-to-width-down/1000?cb=20170415152351"
+    cover: "assets/fiksi/fiksi45.webp"
   },
 ];
 
