@@ -682,7 +682,7 @@ const BOOKS = [
     cover: "assets/fiksi/fiksi57.webp"
   },
     {
-    id: 3057,
+    id: 3058,
     title: "The Castle in The Pyrenees",
     author: "Jostein Gaarder",
     genre: "Fiksi",
@@ -692,7 +692,7 @@ const BOOKS = [
     cover: "assets/fiksi/fiksi58.jpg"
   },
   {
-    id: 3058,
+    id: 3059,
     title: "The Magic Library",
     author: "Jostein Gaarder",
     genre: "Fiksi",
@@ -702,7 +702,7 @@ const BOOKS = [
     cover: "assets/fiksi/fiksi59.jpg"
   },
   {
-    id: 3059,
+    id: 3060,
     title: "The Orange Girl",
     author: "Jostein Gaarder",
     genre: "Fiksi",
@@ -712,7 +712,7 @@ const BOOKS = [
     cover: "assets/fiksi/fiksi60.jpg"
   },
   {
-    id: 3060,
+    id: 3061,
     title: "The Puppeteer",
     author: "Jostein Gaarder",
     genre: "Fiksi",
@@ -722,7 +722,7 @@ const BOOKS = [
     cover: "assets/fiksi/fiksi61.jpg"
   },
   {
-    id: 3061,
+    id: 3062,
     title: "Dunia Anna",
     author: "Jostein Gaarder",
     genre: "Fiksi",
@@ -732,7 +732,7 @@ const BOOKS = [
     cover: "assets/fiksi/fiksi62.jpg"
   },
   {
-    id: 3062,
+    id: 3063,
     title: "Dunia Sophie",
     author: "Jostein Gaarder",
     genre: "Fiksi",
