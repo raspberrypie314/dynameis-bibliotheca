@@ -300,6 +300,7 @@ const BOOKS = [
     description: "Semua bermula dari tepi sungai itu. Ikan-ikan mungil memancingku turun, menggelitik gemasku untuk melompat dan menangkap mereka satu per satu. Dan aku terpancing. Aku masuk ke tepian sungai untuk bermain-main. Hanya  ... aku tidak tahu ... kalau aku akhirnya akan tenggelam. Jauh ... jauh ... ke dalam. Membiarkan air sungai menyesaki paru-paruku. Ketika aku bangun, langit masih biru, dedaunan masih hijau. Namun, ada satu yang berbeda. Aku bukanlah aku yang dulu. Aku tumbuh lima tahun lebih tua, tetapi aku berada 180 tahun lebih awal dibandingkan dengan  yang kukira. Namaku Sekar, kini. Terdampar di masa penjajahan Belanda. Berjuang melawan Darren van de Houston, bersama Ratih dan seorang gadis Belanda, Janet van Coullen. Namun, nasib sialku tak berhenti di sini saja. Aku juga mengemban misi rahasia. Pertanyaannya, sanggupkah aku menyelesaikan misi ini? Padahal aku terpaut ratusan tahun dari rumahku yang sebenarnya?",
     cover: "assets/fiksi/fiksi19.jpeg"
   },
+  /*Goosebumps*/
   {
     id: 3020,
     title: "Bergaya Sebelum Mati",
@@ -307,7 +308,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 113,
-    description: "Lorem",
+    description: "Greg merasa ada yang tidak beres dengan kamera tua yang ditemukannya. Hasil fotonya selalu terlihat . . . berbeda. \n Ketika Greg memotret mobil baru ayahnya, mobil itu tampak ringsek di dalam foto. Dan tak lama kemudian, ayahnya benar-benar mengalami kecelakaan dengan mobil itu. \n Seolah-olah kamera itu bisa meramalkan masa depan—atau lebih buruk lagi. Mungkin kamera itu yang menciptakan masa depan!",
     cover: "assets/fiksi/fiksi20.webp"
   },
   {
@@ -317,7 +318,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 144,
-    description: "Lorem",
+    description: "DIA BUKAN BONEKA BIASA! \n Lindy menamai boneka ventrilokuis yang ditemukannya Slappy. Boneka itu memang agak jelek, tetapi sangat menyenangkan untuk dipelajari cara menggerakkannya agar bisa berbicara. Sementara itu, saudarinya, Kris, merasa iri karena Lindy selalu mendapatkan semua keberuntungan—dan semua perhatian. Rasanya tidak adil! Jadi, Kris memutuskan untuk memiliki boneka ventrilokuisnya sendiri. \n Namun sejak saat itu, kejadian-kejadian aneh, kejam, dan jahat mulai bermunculan. Apakah sebuah boneka benar-benar bisa menjadi dalang di balik semua teror itu?",
     cover: "assets/fiksi/fiksi21.webp"
   },
   {
@@ -327,7 +328,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 115,
-    description: "Lorem",
+    description: "Saat menginap di rumah bibinya yang aneh, Bibi Kathryn, Evan mengunjungi sebuah toko mainan tua yang unik dan membeli sekaleng darah monster yang sudah berdebu. \n Awalnya benda itu sangat menyenangkan untuk dimainkan. Anjing Evan, Trigger, bahkan sangat menyukainya sampai memakannya sedikit. \n Namun kemudian Evan menyadari ada sesuatu yang janggal pada cairan hijau berlendir itu—benda itu tampak terus membesar. Dan terus membesar. Dan terus membesar. Dan semua pertumbuhan itu membuat darah monster tersebut memiliki nafsu makan yang mengerikan...",
     cover: "assets/fiksi/fiksi22.webp"
   },
   {
@@ -337,7 +338,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 132,
-    description: "Lorem",
+    description: "DIA KEMBALI... \n Evan Ross tidak bisa berhenti memikirkan Darah Monster dan apa yang terjadi pada musim panas lalu. Pengalaman itu begitu mengerikan. Sangat menakutkan. Sayangnya, guru sains Evan tidak memercayainya. Kini dia dihukum membersihkan kandang hamster di kelas karena dianggap mengarang cerita.\n Kemudian teman Evan, Andy, datang berkunjung ke kota, dan keadaan berubah dari buruk menjadi jauh lebih buruk. Karena Andy membawakan hadiah untuk Evan. Benda itu berwarna hijau, berlendir, dan mulai membesar...",
     cover: "assets/fiksi/fiksi23.webp"
   },
   {
@@ -347,7 +348,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 147,
-    description: "Lorem",
+    description: "Ketika Lucy memergoki pustakawan musim panas sedang memakan lalat dan berubah menjadi makhluk yang menyeramkan, ia yakin bahwa pria itu adalah monster sungguhan yang hidup.",
     cover: "assets/fiksi/fiksi24.webp"
   },
   {
@@ -357,7 +358,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 160,
-    description: "Lorem",
+    description: "Pada hari ulang tahun Max, ia menemukan semacam cermin ajaib di loteng. Cermin itu bisa membuatnya tidak terlihat. Jadi Max dan teman-temannya mulai bermain 'sekarang terlihat, sekarang menghilang.' \n Sampai akhirnya Max menyadari bahwa ia mulai kehilangan kendali. Ia menghilang sedikit terlalu lama. Dan semakin sulit baginya untuk kembali terlihat. \n Menjadi tidak terlihat berubah menjadi permainan yang sangat berbahaya. Saat Max menghilang lagi berikutnya, akankah itu menjadi... selamanya?",
     cover: "assets/fiksi/fiksi25.webp"
   },
   {
@@ -367,7 +368,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 136,
-    description: "Lorem",
+    description: "Sahabat Brooke, Zeke, baru saja mendapatkan peran utama dalam drama sekolah, 'Sang Hantu' (The Phantom). Zeke sangat mendalami peran itu. Ia suka mengenakan kostum hantu yang mengerikan. Dan menakut-nakuti para pemeran lainnya. \n Brooke merasa Zeke sudah terlalu berlebihan mendalami perannya. Namun kemudian hal-hal yang benar-benar menakutkan mulai terjadi. Sebuah pesan muncul di bagian properti panggung: 'Sang Hantu Menyerang!' Sebuah lampu panggung jatuh menghantam ke bawah. \n Apakah ada seseorang yang berusaha mengacaukan pertunjukan drama itu? Ataukah benar-benar ada sesosok hantu yang tinggal di bawah panggung?",
     cover: "assets/fiksi/fiksi26.webp"
   },
   {
@@ -377,7 +378,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 130,
-    description: "Lorem",
+    description: "Ayah Tommy baru saja menikah lagi, sehingga kini ia memiliki ibu baru dan harus bersekolah di tempat baru, Sekolah Menengah Bell Valley. Tommy sebenarnya tidak membenci sekolah, tetapi mencari teman baru di sana terasa sulit. Gedung sekolah barunya juga sangat luas sampai-sampai siapa pun mudah tersesat. \n Hal itulah yang dialaminya. Tommy tersesat di tengah labirin ruang-ruang kelas kosong. Dan di sanalah ia mulai mendengar suara-suara—suara anak-anak yang menangis meminta tolong dari balik dinding kelas...",
     cover: "assets/fiksi/fiksi27.webp"
   },
   {
@@ -387,7 +388,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 126,
-    description: "Lorem",
+    description: "Samantha Byrd adalah anak yang ceroboh. Kecelakaan yang tinggal menunggu waktu. Dan hal itu membuatnya menjadi anggota tim basket putri yang paling tidak populer. \n Namun semua itu akan segera berubah. Sam baru saja bertemu seseorang yang bisa mengabulkan tiga keinginannya. Sayang sekali Sam tidak lebih berhati-hati saat mengucapkan setiap keinginannya...",
     cover: "assets/fiksi/fiksi28.webp"
   },
   {
@@ -397,7 +398,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 107,
-    description: "Lorem",
+    description: "Dr. Brewer sedang melakukan sedikit eksperimen tanaman di ruang bawah tanahnya. Tidak ada yang perlu dikhawatirkan. Sungguh tidak berbahaya. \n Namun Margaret dan Casey Brewer merasa cemas terhadap ayah mereka. Terutama ketika mereka... bertemu... dengan beberapa tanaman yang sedang ia tanam di bawah sana. \n Lalu mereka menyadari bahwa ayah mereka mulai menunjukkan kecenderungan seperti tanaman. Bahkan, ia tampak semakin layu dan penuh benih. Apakah ini hanya bagian dari eksperimen 'tidak berbahaya' milik ayah mereka? Ataukah ruang bawah tanah itu telah berubah menjadi toko kengerian kecil yang baru?",
     cover: "assets/fiksi/fiksi29.webp"
   },
   {
@@ -407,7 +408,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 142,
-    description: "Lorem",
+    description: "Gabe kembali ke Mesir! Ia belum melupakan kejadian mengerikan tahun lalu, saat ia tersesat di dalam piramida dan bertemu dengan mumi-mumi yang menyeramkan. Jadi, tentu saja ia merasa sedikit gugup. \n Lalu Gabe mendengar takhayul kuno Mesir. Sebuah mantra rahasia yang konon bisa membangkitkan mumi dari kematian. Paman Gabe bilang itu hanya tipuan belaka. Lalu mengapa Gabe bisa mendengar suara-suara aneh dari dalam makam mumi? Mungkinkah...?",
     cover: "assets/fiksi/fiksi30.webp"
   },
   {
@@ -417,7 +418,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 123,
-    description: "Lorem",
+    description: "Dalam upaya membalas dendam kepada pemimpin redaksi koran sekolah yang sok berkuasa, mantan anggota redaksi Ricky Beamer melakukan keisengan yang justru menjadi bumerang dan membuatnya menerima telepon dari para perundung lokal yang ternyata adalah kadal yang sedang menyamar.",
     cover: "assets/fiksi/fiksi31.webp"
   },
   {
@@ -427,7 +428,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 122,
-    description: "Lorem",
+    description: "Gabe sedang menjelajahi lorong-lorong di dalam sebuah piramida Mesir kuno. Sayangnya, Gabe juga tersesat! \n Dan Gabe tidak sendirian. Ada seseorang yang juga berada di dalam piramida itu. Seseorang. Atau sesuatu...",
     cover: "assets/fiksi/fiksi32.webp"
   },
   {
@@ -437,7 +438,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 124,
-    description: "Lorem",
+    description: "Ada sesuatu yang aneh terjadi di Rawa Demam. Sesuatu yang sungguh mengerikan. Semua berawal dari lolongan misterius pada malam hari. Lalu ditemukan kelinci yang terkoyak-koyak. \n Semua orang mengira anjing baru Grady pelakunya. Lagipula, anjing itu memang terlihat persis seperti serigala. Dan tingkahnya tampak agak liar. \n Namun Grady tahu anjingnya hanyalah anjing biasa. Dan kebanyakan anjing tidak melolong ke arah bulan. Atau menghilang pada tengah malam. Atau berubah menjadi makhluk mengerikan saat bulan purnama. Benarkah begitu?",
     cover: "assets/fiksi/fiksi33.webp"
   },
   {
@@ -447,7 +448,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 117,
-    description: "Lorem",
+    description: "Pengarang cerita horor terkenal. Itulah yang diinginkan Zackie Beauchamp. Ia sedang menulis cerita tentang monster gumpalan raksasa. Makhluk merah muda berlendir yang melahap seluruh kota! \n Lalu Zackie menemukan sebuah mesin tik. Di sebuah toko barang antik yang hangus terbakar. Ia membawanya pulang dan mulai mengetik. \n Namun ada sesuatu yang sangat ganjil dengan mesin tik itu. Sesuatu yang sangat berbahaya. Karena kini setiap kata menakutkan yang ditulis Zackie mulai menjadi kenyataan.",
     cover: "assets/fiksi/fiksi34.webp"
   },
   {
@@ -457,7 +458,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 129,
-    description: "Lorem",
+    description: "Jerry sudah tidak sabar untuk menjelajahi gua tua yang gelap dan menyeramkan yang ditemukannya di tepi pantai. Lalu anak-anak lain menceritakan sebuah kisah kepadanya. Kisah tentang sesosok hantu yang berusia tiga ratus tahun. Hantu yang keluar saat bulan purnama. Hantu . . . yang tinggal jauh di dalam gua itu! \n Jerry tahu itu hanyalah cerita hantu karangan konyol lainnya . . . benarkah begitu?!",
     cover: "assets/fiksi/fiksi35.webp"
   },
   {
@@ -467,7 +468,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 122,
-    description: "Lorem",
+    description: "Drew dan sahabatnya, Walker, telah merencanakan keisengan Halloween yang sempurna—pembalasan dendam pamungkas terhadap anak-anak nakal di lingkungan mereka.",
     cover: "assets/fiksi/fiksi36.webp"
   },
   {
@@ -477,7 +478,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 125,
-    description: "Lorem",
+    description: "Courtney benar-benar tukang pamer. Ia mengira dirinya sangat pemberani; dan ia selalu membuat Eddie serta teman-temannya terlihat seperti pengecut. \n Namun kini Eddie merasa sudah cukup muak. Ia bertekad menakut-nakuti Courtney sekali dan untuk selamanya. Dan ia sudah menyiapkan rencana yang sempurna untuk melakukannya. \n Eddie akan memancing Courtney turun ke Muddy Creek. Karena ia tahu Courtney benar-benar memercayai rumor konyol tentang monster-monster itu. Bahwa ada Monster Lumpur yang tinggal jauh di dalam sungai tersebut. Sayang sekali Eddie tidak ikut memercayai rumor itu. Karena rumor itu bisa saja benar-benar nyata.",
     cover: "assets/fiksi/fiksi37.webp"
   },
   {
@@ -487,7 +488,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 126,
-    description: "Lorem",
+    description: "Yakin bahwa ada sesuatu yang menyeramkan pada guru piano barunya, Jerry segera mendengar cerita-cerita mengerikan tentang sekolah musik Dr. Shreek dan para murid yang tidak pernah menyelesaikan pelajaran mereka dalam keadaan hidup.",
     cover: "assets/fiksi/fiksi38.webp"
   },
   {
@@ -497,7 +498,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 149,
-    description: "Lorem",
+    description: "Makanannya tidak enak. Para pembinanya agak aneh. Dan direktur perkemahannya tampak tidak waras. Billy masih bisa mengatasi semua itu. \n Namun kemudian hal-hal aneh mulai terjadi setelah hari gelap, orang tuanya tidak membalas surat-suratnya, dan teman-teman sesama peserta kemah mulai menghilang. Apa yang sebenarnya terjadi? \n Camp Nightmoon sedang berubah menjadi Camp Nightmare! Dan Billy mungkin saja menjadi korban berikutnya.",
     cover: "assets/fiksi/fiksi39.webp"
   },
   {
@@ -507,7 +508,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 112,
-    description: "Lorem",
+    description: "Masuklah dengan risiko ditanggung sendiri: Buku Goosebumps pertama yang pernah terbit. \n Josh yang berusia 11 tahun dan Amanda yang berusia 12 tahun baru saja pindah ke rumah tertua dan teraneh di lingkungan itu—kedua bersaudara ini menduga rumah tersebut bahkan mungkin berhantu! Namun tentu saja, orang tua mereka tidak percaya. 'Kalian akan terbiasa,' kata mereka. 'Keluarlah dan cari teman-teman baru.' \n Akan tetapi, anak-anak menyeramkan di sana tidak seperti siapa pun yang pernah ditemui Josh dan Amanda sebelumnya. Dan ketika mereka mengambil jalan pintas melewati pemakaman pada suatu malam, Josh dan Amanda pun mengetahui alasannya.",
     cover: "assets/fiksi/fiksi40.webp"
   },
   {
@@ -517,7 +518,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 123,
-    description: "Lorem",
+    description: "Saat menemukan makhluk-makhluk dari peternakan cacing di ruang bawah tanahnya berada di tempat-tempat yang tidak terduga dan tidak diinginkan—seperti di tempat tidurnya, sikat giginya, dan spagetinya—Todd yang terobsesi dengan cacing justru merasa jijik oleh benda-benda yang dulu sering ia gunakan untuk menyiksa saudara perempuannya.",
     cover: "assets/fiksi/fiksi41.webp"
   },
   {
@@ -527,7 +528,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 131,
-    description: "Lorem",
+    description: "Desa Manusia Serigala (Werewolf Village). Seluncuran Maut (The Doom Slide). Pelayaran Peti Mati (The Coffin Cruise). Itulah beberapa wahana mengerikan yang menanti Luke dan Lizzy Morris di HorrorLand.",
     cover: "assets/fiksi/fiksi42.webp"
   },
   {
@@ -537,7 +538,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 121,
-    description: "Lorem",
+    description: "Jodie sangat senang mengunjungi pertanian kakek dan neneknya. Memang, tempat itu bukan tempat paling menarik di dunia. Namun, Kakek selalu menceritakan kisah-kisah seram yang hebat. Dan kue kering keping cokelat buatan Nenek adalah yang terbaik. \n Akan tetapi, musim panas ini pertanian itu benar-benar berubah. Ladang jagungnya tampak gersang. Kakek dan Nenek terlihat sangat kelelahan. Dan satu orang-orangan sawah yang biasanya ada telah digantikan oleh dua belas orang-orangan sawah berwajah jahat. \n Lalu pada suatu malam, Jodie melihat sesuatu yang sangat ganjil. Orang-orangan sawah itu tampak bergerak. Berkedut-kedut di atas tiang pancangnya. Hidup kembali...",
     cover: "assets/fiksi/fiksi43.webp"
   },
   {
@@ -547,7 +548,7 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 137,
-    description: "Lorem",
+    description: "Lingkungan sekitar rumah Hannah menjadi agak—aneh. Sejak anak laki-laki baru itu pindah ke rumah sebelah. Namun kapan dia pindah? Bukankah rumah itu masih kosong saat Hannah pergi tidur malam sebelumnya? Mengapa rumah itu masih tampak begitu terbengkalai? \n Hannah tidak mendapatkan jawaban apa pun dari tetangga barunya itu. Dia terus saja menghilang dengan cara-cara yang paling aneh. Dan wajahnya begitu pucat... Apakah Hannah sedang dihantui oleh... tetangga hantu?",
     cover: "assets/fiksi/fiksi44.webp"
   },
   {
@@ -557,8 +558,188 @@ const BOOKS = [
     genre: "Fiksi",
     priceCategory: "A",
     pages: 119,
-    description: "Lorem",
+    description: "Carly Beth mengira ia telah menemukan topeng Halloween terbaik yang pernah ada. Dengan kulit berwarna kuning kehijauan dan taring binatang yang panjang, topeng itu membuat takut seluruh lingkungan tempat tinggalnya. \n Tak lama kemudian, topeng itu juga memberikan dampak yang mengejutkan pada Carly Beth. \n Ia mencoba melepaskannya . . . tetapi topeng itu tidak mau bergeser sedikit pun!",
     cover: "assets/fiksi/fiksi45.webp"
+  },
+    {
+    id: 3046,
+    title: "Batu Bertuah",
+    author: "J.K Rowling",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 276,
+    description: "Harry Potter belum pernah mendengar tentang Hogwarts ketika surat-surat mulai berjatuhan di keset Privet Drive nomor empat. Alamat ditulis dengan tinta hijau di atas perkamen kekuningan dengan segel ungu, surat-surat itu disita secara cepat oleh bibi dan pamannya yang menakutkan. Kemudian, pada hari ulang tahun Harry yang kesebelas, Rubeus Hagrid, seorang manusia raksasa bermata kumbang menyerbu masuk dengan berita mengherankan: Harry Potter adalah seorang penyihir, dan dia mendapatkan tempat di Sekolah Sihir Hogswarts. Petualangan menakjubkan segera dimulai!",
+    cover: "assets/fiksi/fiksi46.jpg"
+  },
+  {
+    id: 3047,
+    title: "Kamar Rahasia",
+    author: "J.K Rowling",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 287,
+    description: "Musim panas Harry Potter sudah termasuk ulang tahun yang paling buruk, peringatan malapetaka dari elf rumah bernama Dobby, dan penyelamatan dari keluarga Dursley oleh Ron Weasley, temannya, dalam sebuah mobil terbang tersihir! Kembali di Sekolah Sihir Hogswarts untuk tahun kedua, Harry mendengar bisikan aneh menggema melalui koridor kosong – dan kemudian serangan-serangan dimulai. Murid-murid ditemukan seakan berubah menjadi batu… Prediksi sinis Dobby sepertinya menjadi nyata.",
+    cover: "assets/fiksi/fiksi47.jpg"
+  },
+  {
+    id: 3048,
+    title: "Tawanan Azkaban",
+    author: "J.K Rowling",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 381,
+    description: "Saat Bus Ksatria menembus kegelapan dan berdecit berhenti di depannya, itulah awal dari tahun yang jauh dari kata biasa di Hogwarts bagi Harry Potter. Sirius Black, pembunuh massa yang kabur dan juga pengikut Lord Voldemort, sedang dalam pelarian – dan mereka bilang, dia datang mengejar Harry. Di kelas Ramalan, yang baru pertama kali dihadirinya, Profesor Trelawney melihat sebuah pertanda maut dalam daun teh Harry… Namun mungkin yang paling mengerikan dari semua adalah Dementor berpatroli di lingkungan sekolah, dengan kecupan mengisap jiwa…",
+    cover: "assets/fiksi/fiksi48.jpg"
+  },
+  {
+    id: 3049,
+    title: "Piala Api",
+    author: "J.K Rowling",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 604,
+    description: "Turnamen Triwizard akan diselenggarakan di Hogwarts. Hanya penyihir berusia di atas tujuh belas yang diizinkan ikut – namun itu tidak menghentikan Harry bermimpi bahwa dirinya akan memenangkan kompetisi. Lalu pada acara Hallowe’en, ketika Piala Api menjatuhkan pilihannya, Harry terpana mengetahui namanya adalah salah satu yang dipilih oleh piala sihir tersebut. Dia akan menghadapi tugas menentang maut, naga, dan penyihir Gelap, namun dengan bantuan sahabat-sahabatnya, Ron dan Hermione, dia mungkin berhasil lolos – tetap hidup!",
+    cover: "assets/fiksi/fiksi49.jpg"
+  },
+  {
+    id: 3050,
+    title: "Ordo Phoenix",
+    author: "J.K Rowling",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 819,
+    description: "Masa kegelapan telah tiba di Hogwarts. Setelah serangan Dementor pada sepupunya, Dudley, Harry Potter mengetahui bahwa Voldemort tak akan berhenti mencarinya. Ada banyak yang menyangkal kembalinya Pangeran Kegelapan, namun Harry tidak sendirian: sebuah orde rahasia berkumpul di Grimmauld Place untuk bertarung melawan kekuatan Kegelapan. Harry harus mengizinkan Profesor Snape mengajarinya cara melindungi diri dari serangan ganas Voldemort pada pikirannya. Namun serangan bertambah kuat hari demi hari dan Harry kehabisan waktu…",
+    cover: "assets/fiksi/fiksi50.jpg"
+  },
+  {
+    id: 3051,
+    title: "Pangeran Berdarah Campuran",
+    author: "J.K Rowling",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 539,
+    description: "Saat Dumbledore tiba di Privet Drive suatu malam di musim panas untuk membawa Harry Potter, tangan pemegang-tongkatnya menghitam dan berkerut, namun dia tidak bilang mengapa. Rahasia dan kecurigaan menyebar di dunia sihir, dan Hogwarts sendiri tidak aman. Harry yakin bahwa Malfoy memiliki Tanda Kegelapan: ada Pelahap Maut di antara mereka. Harry akan butuh sihir yang kuat dan teman sejati selagi ia menjelajahi rahasia tergelap Voldemort, dan Dumbledore mempersiapkannya untuk menghadapi takdir…",
+    cover: "assets/fiksi/fiksi51.jpg"
+  },
+  {
+    id: 3052,
+    title: "Relikui Kematian",
+    author: "J.K Rowling",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 659,
+    description: "Selagi menaiki sespan motor Hagrid dan menerbangkannya ke langit, meninggalkan Privet Drive untuk terakhir kalinya, Harry Potter mengetahui bahwa Lord Voldemort dan para Pelahap Maut tidak jauh di belakangnya. Mantra pelindung yang telah menjaga Harry tetap selamat sampai sekarang, kini telah patah, namun dia tidak bisa terus bersembunyi. Pangeran Kegelapan mengembuskan rasa takut ke segala sesuatu yang Harry sayangi dan untuk menghentikannya, Harry harus mencari dan menghancurkan Horcrux yang tersisa. Pertempuran terakhir harus dimulai – Harry harus berdiri dan menghadapi musuhnya…",
+    cover: "assets/fiksi/fiksi52.jpg"
+  },
+  {
+    id: 3053,
+    title: "Origin",
+    author: "Dan Brown",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 575,
+    description: "Robert Langdon diundang menghadiri acara pengungkapan penemuan Edmond Kirsch, seorang miliarder sekaligus ilmuwan komputer, di Museum Guggenheim, Spanyol. Kirsch yang ateis, sesumbar temuannya akan mengubah wajah dunia selamanya. Temuan yang diklaim akan menjawab dua pertanyaan fundamental eksistensi manusia itu digelar secara langsung melalui internet dan disiarkan ke seluruh dunia. \n Namun, terjadi kekacauan. Kirsch terbunuh, sementara Langdon malah dituduh terlibat dalam pembunuhan dan menculik tunangan calon raja Spanyol. Langdon harus berkejaran dengan waktu untuk membuktikan bahwa dia tak bersalah, sekaligus mengungkap apa sebenarnya temuan Kirsch yang membuat pria itu harus kehilangan nyawa. Menyusuri koridor-koridor gelap rahasia sejarah dan agama, Langdon harus berpikir cepat untuk mengungkapkan rahasia sekaligus menghindari musuh yang sepertinya tahu segala dan mendapat dukungan dari Istana Kerajaan Spanyol. \n Berhasilkah Langdon memecahkan teka-teki temuan Kirsch yang sepertinya menyalakan api konspirasi jahat di seluruh dunia Tokoh-tokoh agama terbunuh, kaum fanatik menebarkan ancaman, sementara musuh tersembunyi terus bisa menebak langkah mereka. Pada saat sepertinya tak ada jalan keluar, satu sosok misterius membantu Langdon di sepanjang jalan. Siapakah sosok dingin tanpa emosi ini? Akankah dia benar membantu Langdon mengungkapkan temuan Kirsch atau malah menjebak Langdon dalam kelindan konspirasi yang akan menghancurkan kemanusiaan?",
+    cover: "assets/fiksi/fiksi53.jpg"
+  },
+  {
+    id: 3054,
+    title: "Inferno",
+    author: "Dan Brown",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 644,
+    description: "Tengah malam, Robert Langdon terbangun di rumah sakit dan syok saat mendapati dirinya ada di Florence, Italia. Padahal, ingatan terakhirnya adalah berjalan pulang setelah memberi kuliah di Harvard. Belum sempat Langdon memahami keganjilan ini, dunianya meledak dalam kekacauan. Di depan mata, dokter yang merawatnya ditembak mati. Langdon berhasil lolos berkat Sienna Brooks, seorang dokter muda yang penuh rahasia. \n Dalam pelarian, Langdon menyadari bahwa dia memiliki sebuah stempel kuno berisi kode rahasia ciptaan ilmuwan fanatik yang terobsesi pada kehancuran dunia berdasarkan mahakarya terhebat yang pernah ditulis—Inferno karya Dante. Ciptaan genetis ilmuwan tersebut mengancam kelangsungan umat manusia, Langdon harus berpacu dengan waktu memecahkan teka-teki yang berkelindan dalam puisi-puisi gelap Dante Alighieri. Belum lagi, dia harus menghindari sepasukan tentara berseragam hitam yang bertekad menangkapnya.   ",
+    cover: "assets/fiksi/fiksi54.jpg"
+  },
+    {
+    id: 3055,
+    title: "Digital Fortress",
+    author: "Dan Brown",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 258,
+    description: "Lupakan tank, pesawat tempur, dan senjata-senjata mutakhir! Senjata pamungkas modern ada di server, komputer, dan web. Sebuah kode sederhana, tapi cerdik luar biasa, yang bisa melumpuhkan satu negara. NSA, biro intelijen termasyhur di dunia, mengalami dilema. Mesin pemecah kode tercanggih mereka menemukan sebuah kode misterius tak terpecahkan. Susan Fletcher, kepala kriptografer NSA, terkejut ketika menyadari bahwa NSA sedang disandera. Bukan oleh bom atau senjata, melainkan oleh kode yang sangat licik sehingga bisa melumpuhkan seluruh sistem intelijen Amerika. Dikejar waktu, Susan berusaha menyelamatkan informasi-informasi rahasia negara. Tetapi, ternyata ancaman pengkhianatan dan dusta berkelindan di NSA. Susan harus berusaha memilah di antara ribuan informasi untuk menemukan kebenaran.",
+    cover: "assets/fiksi/fiksi55.jpeg"
+  },
+    {
+    id: 3056,
+    title: "Deception Point",
+    author: "Dan Brown",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 701,
+    description: "Rachel Sexton, analis intelijen Gedung Putih, menghadapi dilema ketika Presiden Amerika Serikat memintanya menyelidiki penemuan ganjil NASA di Kutub Utara. Apalagi Senator Sexton, ayah Rachel, hendak menantang sang Presiden dalam pemilihan mendatang. Rachel curiga bahwa Presiden hanya ingin memanfaatkannya dalam sebuah intrik politik. \n Situasi semakin genting ketika Rachel bersama akademisi Michael Tolland diburu oleh pasukan misterius akibat penemuan NASA tersebut, yang berujung pada kematian ilmuwan dan upaya membongkar muslihat besar yang dirancang untuk menipu dunia.",
+    cover: "assets/fiksi/fiksi56.webp"
+  },
+    {
+    id: 3057,
+    title: "Malaikat dan Iblis",
+    author: "Dan Brown",
+    genre: "Fiksi",
+    priceCategory: "A",
+    pages: 692,
+    description: "MENGASAH OTAK \n MENANTANG IMAN LAGI! \n ''Petualangan aktual yang mendebarkan ... Menarik, alur cerita yang cepat, dengan tingkat IQ yang sangat tinggi.'' \n — San Francisco Chronicle \n ''Bacaan yang penuh intrik, imajinatif, dan sangat menegangkan.'' \n — Dale Brown, pengarang buku laris versi New York Times",
+    cover: "assets/fiksi/fiksi57.webp"
+  },
+    {
+    id: 3057,
+    title: "The Castle in The Pyrenees",
+    author: "Jostein Gaarder",
+    genre: "Fiksi",
+    priceCategory: "B",
+    pages: 296,
+    description: "Lima tahun kebahagiaan Steinn dan Solrun retak ketika perjalanan menuju pegunungan berujung pada insiden menabrak seorang nenek. Sejak saat itu mereka berpisah dan menempuh jalur hidup masing-masing—hingga tiga puluh tahun berselang, keduanya kembali berjumpa di balkon hotel yang dulu menjadi tujuan liburan mereka sebelum peristiwa tabrak lari tersebut. \n Apa yang sesungguhnya terjadi tiga dekade lalu? Benarkah mereka memicu kematian yang tak disengaja, dan mengapa insiden tertabraknya perempuan tua itu tak pernah mencuat di berita maupun dilaporkan? \n Melalui The Castle in the Pyrenees, Jostein Gaarder menyoroti jiwa dan nurani manusia lewat relasi dua insan, sekaligus menelisik letak kesadaran manusia di alam semesta: apakah sains mampu mengurai segalanya, atau ada kekuatan tak kasatmata yang turut mengendalikan hidup kita?",
+    cover: "assets/fiksi/fiksi58.jpg"
+  },
+  {
+    id: 3058,
+    title: "The Magic Library",
+    author: "Jostein Gaarder",
+    genre: "Fiksi",
+    priceCategory: "B",
+    pages: 292,
+    description: "Pembaca yang baik, \n Buku di tangan Anda ini benar-benar unik. Susah menggambarkan isinya. Tapi, kira-kira seperti ini:\n Dua saudara sepupu, Berit dan Nils, tinggal di kota yang berbeda. Untuk berhubungan, kedua remaja ini membuat sebuah buku-surat yang mereka tulisi dan saling kirimkan di antara mereka. Anehnya, ada seorang wanita misterius, Bibbi Bokken, yang mengincar buku-surat itu. Bersama komplotannya, tampaknya Bibbi menjalankan sebuah rencana rahasia atas diri Berit dan Nils. Rencana itu berhubungan dengan sebuah perpustakaan ajaib dan konspirasi dunia perbukuan. Berit dan Nils tidak gentar, bahkan bertekad mengungkap misteri ini dan menemukan Perpustakaan Ajaib. \n Buku ini juga berisi cerita detektif, cerita misteri, perburuan harta karun, petualangan ala Lima Sekawan, Astrid Lindgren, Ibsen, Klasifikasi Desimal Dewey, Winnie the Pooh, Anne Frank, kisah cinta, korespondensi, teori sastra, teori fiksi, teori menulis, puisi, sejarah buku, drama, film perpustakaan, penerbitan, humor, konspirasi \n ....",
+    cover: "assets/fiksi/fiksi59.jpg"
+  },
+  {
+    id: 3059,
+    title: "The Orange Girl",
+    author: "Jostein Gaarder",
+    genre: "Fiksi",
+    priceCategory: "B",
+    pages: 265,
+    description: "Bagaimana perasaanmu jika mendapat surat seperti di atas dari ayahmu yang meninggal sebelas tahun lalu? \n Itulah yang dialami oleh Georg Røed pada usianya yang ke-15. Dia tak habis pikir mengapa ayahnya, di kala menjelang wafat, memutuskan untuk menuliskan kisah cintanya dengan seorang gadis misterius. Si Gadis Jeruk, demikian ayahnya menyebut gadis tersebut. Siapa sebenarnya si Gadis Jeruk itu? Dan mengapa pula ayahnya menanyakan kabar Teleskop Ruang Angkasa Hubble? \n Bersama Georg, kamu akan diajak menjelajahi sebuah dunia yang di dalamnya kehidupan nyata dijalani seperti dalam dongeng. Dari sebuah kisah cinta, beralih ke perenungan tentang alam semesta, sampai pada pertanyaan filosofis tentang hidup, sebuah pertanyaan yang menentukan makna hidup.",
+    cover: "assets/fiksi/fiksi60.jpg"
+  },
+  {
+    id: 3060,
+    title: "The Puppeteer",
+    author: "Jostein Gaarder",
+    genre: "Fiksi",
+    priceCategory: "B",
+    pages: 352,
+    description: "Jakop Jacobsen menjalani hidup yang biasa-biasa saja, dengan teman terdekat bernama Pelle Skrindo—sosok mirip bajak laut yang datang dan pergi semaunya—serta sahabat pena kesayangan, Agnes. Ia gemar melayat ke berbagai pemakaman lalu menceritakan pengalamannya, termasuk pengamatannya tentang keluarga para mendiang, kepada Agnes. \n Hidup menyendiri membuat Jakop haus akan teman bercerita, sementara Pelle lebih sering membantahnya ketimbang menyimak. Akibatnya, ia mencari rasa kedekatan sesaat di pemakaman dengan ikut larut dalam duka keluarga, meski harus mengada-ada soal hubungannya dengan almarhum. Semuanya berubah saat ia bertemu Agnes di salah satu pemakaman dan tak bisa lagi bersandiwara; demi menjaga hubungan mereka, Jakop dihadapkan pada keharusan membuka jati diri—dan pertanyaannya, apakah ia sanggup? \n Lewat The Puppeteer, Jostein Gaarder mengajak pembaca merenungkan kesepian, persahabatan, serta pencarian makna dan arah hidup dalam kisah yang hangat sekaligus menggugah empati.",
+    cover: "assets/fiksi/fiksi61.jpg"
+  },
+  {
+    id: 3061,
+    title: "Dunia Anna",
+    author: "Jostein Gaarder",
+    genre: "Fiksi",
+    priceCategory: "B",
+    pages: 256,
+    description: "''Nova sayang, aku tak tahu bagaimana rupa dunia saat kau membaca surat ini ....'' \n Bumi 2082, Nova sangat terkejut saat tiba-tiba di terminal online-nya muncul surat dari nenek buyutnya, Anna. Surat yang ditulis 70 tahun lalu, tepat tanggal 12.12.12. Tepat saat nenek buyutnya berusia 16 tahun seperti Nova saat ini. \n Sungguh misterius, bagaimana mungkin 70 tahun lalu nenek buyutnya sudah tahu bahwa kelak cicitnya bernama Nova? Dan dari mana nenek buyutnya tahu tentang keresahan-keresahan Nova? Tentang bumi yang sudah tak seindah dulu lagi, tentang spesies yang punah, tanah-tanah yang tenggelam, kutub yang meleleh. Dan, benarkah cincin rubi merah dari legenda Aladin, menjadi kunci untuk mengembalikan keseimbangan bumi? Cincin yang selama ini melingkar di jari Anna, nenek buyutnya?",
+    cover: "assets/fiksi/fiksi62.jpg"
+  },
+  {
+    id: 3062,
+    title: "Dunia Sophie",
+    author: "Jostein Gaarder",
+    genre: "Fiksi",
+    priceCategory: "B",
+    pages: 800,
+    description: "Sophie, seorang pelajar sekolah menengah berusia empat belas tahun. Suatu hari sepulang sekolah, dia mendapat sebuah surat misterius yang hanya berisikan satu pertanyaan: “Siapa kamu?” Belum habis keheranannya, pada hari yang sama dia mendapat surat lain yang bertanya: “Dari manakah datangnya dunia?” Seakan tersentak dari rutinitas hidup sehari-hari, surat-surat itu membuat Sophie mulai mempertanyakan soal-soal mendasar yang tak pernah dipikirkannya selama ini. Dia mulai belajar filsafat.",
+    cover: "assets/fiksi/fiksi63.jpg"
   },
 ];
 
